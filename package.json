@@ -1,0 +1,14 @@
+{
+  "name": "azure-node-data-display",
+  "version": "1.0.0",
+  "description": "Simple Node.js app that reads data.txt and displays it. Tutorial for deploying to Azure Web App.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=14"
+  },
+  "dependencies": {}
+}
